@@ -1,0 +1,6 @@
+{
+  "name": "GitHub Profile Analyzer",
+  "description": "Analyze GitHub developer profiles with real-time stats, AI character roasts, language distribution, and a persistent simulated MySQL server.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
